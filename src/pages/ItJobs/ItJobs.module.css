@@ -1,0 +1,167 @@
+.pageFrame {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    padding-top: 10vh;
+    color: #e5e7eb;
+}
+
+.pageContainer {
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem;
+}
+
+.pageTitle {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #ffffff;
+}
+
+
+/* LAYOUT */
+
+.layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+
+/* JOB LIST */
+
+.jobsSection {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.jobCard {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+    border-radius: 18px;
+    padding: 1.8rem;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.jobCard:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
+}
+
+
+/* HEADER */
+
+.jobHeader {
+    display: flex;
+    gap: 1.2rem;
+    align-items: center;
+}
+
+.companyLogo {
+    width: 100px;
+    height: 100px;
+    object-fit: fill;
+    border-radius: 5px;
+}
+
+.companyName {
+    color: #94a3b8;
+    font-size: 0.95rem;
+}
+
+.expBadge {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 4px 10px;
+    font-size: 0.8rem;
+    border-radius: 20px;
+    background: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+}
+
+
+/* DESCRIPTION */
+
+.jobDesc {
+    margin: 1.2rem 0;
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+
+/* FOOTER */
+
+.cardFooter {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.applyButton {
+    background: linear-gradient(135deg, #38bdf8, #2563eb);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    color: #fff;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.applyButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.45);
+}
+
+
+/* SIDE PANEL */
+
+.sidePanel {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    border-radius: 16px;
+    padding: 1.5rem;
+}
+
+.sidePanel h2 {
+    margin-bottom: 1rem;
+}
+
+.sidePanel ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidePanel li {
+    padding: 10px 0;
+    color: #cbd5e1;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.sidePanel li:hover {
+    color: #38bdf8;
+}
+
+
+/* STATES */
+
+.stateText {
+    text-align: center;
+    color: #cbd5e1;
+    margin-top: 3rem;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .pageTitle {
+        font-size: 2rem;
+    }
+}

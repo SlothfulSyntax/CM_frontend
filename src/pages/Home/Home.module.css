@@ -1,0 +1,154 @@
+.pageFrame {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    padding-top: 10vh;
+    color: #e5e7eb;
+}
+
+.pageContainer {
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem;
+}
+
+
+/* HERO */
+
+.heroSection {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.mainTitle {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.subTitle {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+    color: #cbd5e1;
+}
+
+
+/* JOB CHIPS */
+
+.jobType {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 2rem;
+}
+
+.chip,
+.chipPrimary {
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.chip {
+    background: rgba(255, 255, 255, 0.08);
+    color: #e5e7eb;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.chip:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.chipPrimary {
+    background: linear-gradient(135deg, #38bdf8, #2563eb);
+    color: white;
+    text-decoration: none;
+}
+
+.chipPrimary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.4);
+}
+
+
+/* BODY */
+
+.bodyContainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.glassCard {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.sectionTitle {
+    font-size: 1.6rem;
+    margin-bottom: 1.5rem;
+    color: #f8fafc;
+}
+
+
+/* COMPANIES */
+
+.companyGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 1rem;
+}
+
+.companyBadge {
+    padding: 12px;
+    text-align: center;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.companyBadge:hover {
+    background: linear-gradient(135deg, #38bdf8, #2563eb);
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+
+/* LINKS */
+
+.linkList {
+    list-style: none;
+    padding: 0;
+}
+
+.linkList li {
+    margin-bottom: 12px;
+}
+
+.linkList a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.linkList a:hover {
+    text-decoration: underline;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .bodyContainer {
+        grid-template-columns: 1fr;
+    }
+
+    .mainTitle {
+        font-size: 2.2rem;
+    }
+}
