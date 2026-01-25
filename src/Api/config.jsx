@@ -3,10 +3,11 @@
  * Reason - To specify frontend configurations
  */
 
-export const baseURL = "http://127.0.0.1:8000";
+// export const baseURL = "http://127.0.0.1:8000";
+export const baseURL = "https://cm-backend-efpi.onrender.com";
 
 const config = {
-  baseURL : baseURL,
+  baseURL: baseURL,
   apiBaseURL: `${baseURL}/api/v1`,
   staticBaseURL: `${baseURL}/static/`,
   apiTimeout: 500000,
