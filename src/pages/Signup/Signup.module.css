@@ -19,7 +19,7 @@
 
 .signupImage {
     display: flex;
-    background-image: url("C:\Users\tejas\OneDrive\Desktop\CM\frontend\src\assets\signup_.jpg");
+    background-image: url("../../assets/signup.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;

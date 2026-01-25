@@ -28,7 +28,7 @@
 
 .loginImage {
     display: flex;
-    background-image: url("C:\Users\tejas\OneDrive\Desktop\CM\frontend\src\assets\login_.png");
+    background-image: url("../../assets/login.jpg");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
